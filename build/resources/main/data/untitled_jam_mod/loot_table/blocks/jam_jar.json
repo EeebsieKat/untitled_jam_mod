@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "untitled_jam_mod:blocks/jam_jar",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "untitled_jam_mod:jam_jar"
+        }
+      ]
+    }
+  ]
+}

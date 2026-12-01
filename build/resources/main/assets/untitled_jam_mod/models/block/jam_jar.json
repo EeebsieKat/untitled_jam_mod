@@ -1,0 +1,8 @@
+{
+  "parent": "untitled_jam_mod:custom/jamjar",
+  "textures": {
+    "all": "untitled_jam_mod:block/jamjar",
+    "particle": "untitled_jam_mod:block/jamjar",
+    "0": "untitled_jam_mod:block/jamjar"
+  }
+}

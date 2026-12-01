@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 1,
+      "untitled_jam_mod:jam_jar": 9,
+      "minecraft:carved_pumpkin": 1,
+      "untitled_jam_mod:sweet_berry_jam": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1190,
+      "minecraft:time_since_rest": 7964,
+      "minecraft:walk_one_cm": 8481,
+      "minecraft:total_world_time": 8010,
+      "minecraft:leave_game": 9,
+      "minecraft:fly_one_cm": 8096,
+      "minecraft:crouch_one_cm": 1768,
+      "minecraft:sneak_time": 510,
+      "minecraft:play_time": 3982,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 33,
+      "minecraft:time_since_death": 3982
+    }
+  },
+  "DataVersion": 4790
+}

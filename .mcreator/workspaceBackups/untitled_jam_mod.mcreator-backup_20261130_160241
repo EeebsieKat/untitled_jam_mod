@@ -1,0 +1,70 @@
+{
+  "mod_elements": [
+    {
+      "name": "JamJar",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/untitled_jam_mod/loot_table/blocks/jam_jar.json",
+          "src/main/resources/assets/untitled_jam_mod/items/jam_jar.json",
+          "src/main/resources/assets/untitled_jam_mod/blockstates/jam_jar.json",
+          "src/main/resources/assets/untitled_jam_mod/models/item/jam_jar.json",
+          "src/main/resources/assets/untitled_jam_mod/models/block/jam_jar.json",
+          "src/main/java/net/mcreator/untitledjammod/block/JamJarBlock.java"
+        ]
+      },
+      "path": "~/Jams"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~JamJar@CUSTOM:JamJar"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.untitled_jam_mod.jam_jar": "Jam Jar"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledJamModModBlocks.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledJamModModItems.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/untitledjammod/UntitledJamModMod.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledJamModModTabs.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Jams",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "untitled_jam_mod",
+    "modName": "Untitled Jam Mod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "modElementsPackage": "net.mcreator.untitledjammod"
+  },
+  "mcreatorVersion": 202600233518
+}
