@@ -7,6 +7,6 @@ net.neoforged.fml.startup.Client
 --assetIndex
 30
 --assetsDir
-/home/eeebsie/.mcreator/gradle/caches/neoformruntime/assets
+C:\\Users\\rayhj\\.mcreator\\gradle\\caches\\neoformruntime\\assets
 
 # User Supplied Program Arguments

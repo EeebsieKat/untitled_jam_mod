@@ -126,6 +126,7 @@
     },
     "unbreakable": false,
     "vanillaToolTier": "NONE",
+    "placingCondition": "JamJarBlockValidPlacementCondition",
     "isBonemealable": false,
     "sensitiveToVibration": false,
     "vibrationalEvents": [],

@@ -1,0 +1,2 @@
+/summon minecraft:iron_golem
+/time set day
