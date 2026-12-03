@@ -21,9 +21,7 @@ public class UntitledJamModModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
-			tabData.accept(UntitledJamModModBlocks.JAM_JAR.get().asItem());
 			tabData.accept(UntitledJamModModItems.SWEET_BERRY_JAMSICLE.get());
-			tabData.accept(UntitledJamModModBlocks.SWEET_BERRY_JAM.get().asItem());
 		}
 	}
 }

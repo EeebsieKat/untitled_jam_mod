@@ -3,9 +3,9 @@
   "_type": "item",
   "definition": {
     "renderType": 1,
-    "texture": "minecraft:barrier",
+    "texture": "sweet_berry_jamsicle",
     "customModelName": "sweetberryjamsicle:default",
-    "guiTexture": "",
+    "guiTexture": "sweet_berry_jamsicle",
     "customProperties": {},
     "states": [],
     "animations": [],

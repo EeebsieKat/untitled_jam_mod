@@ -1,8 +1,29 @@
 {
   "stats": {
-    "minecraft:mined": {
-      "minecraft:oak_leaves": 1,
-      "minecraft:grass_block": 3
+    "minecraft:used": {
+      "minecraft:oak_trapdoor": 11,
+      "minecraft:grass_block": 23,
+      "minecraft:observer": 6,
+      "minecraft:blue_ice": 4,
+      "untitled_jam_mod:sweet_berry_jamsicle": 28,
+      "minecraft:netherite_sword": 23,
+      "minecraft:oak_leaves": 24,
+      "minecraft:redstone": 20,
+      "untitled_jam_mod:sweet_berry_jam": 23,
+      "minecraft:acacia_log": 10,
+      "minecraft:stone": 56,
+      "minecraft:oak_stairs": 41,
+      "minecraft:cooked_beef": 3,
+      "minecraft:slime_block": 4,
+      "minecraft:water_bucket": 8,
+      "minecraft:sticky_piston": 7,
+      "untitled_jam_mod:jam_jar": 15,
+      "minecraft:item_frame": 6,
+      "minecraft:redstone_torch": 2,
+      "minecraft:bucket": 3,
+      "minecraft:carved_pumpkin": 3,
+      "minecraft:dirt": 3,
+      "minecraft:oak_door": 16
     },
     "minecraft:picked_up": {
       "minecraft:dirt": 3,
@@ -33,30 +54,35 @@
       "minecraft:mutton": 4,
       "minecraft:netherite_sword": 1
     },
-    "minecraft:used": {
-      "minecraft:oak_trapdoor": 11,
-      "minecraft:grass_block": 23,
-      "minecraft:observer": 6,
-      "minecraft:blue_ice": 4,
-      "untitled_jam_mod:sweet_berry_jamsicle": 28,
-      "minecraft:netherite_sword": 23,
-      "minecraft:oak_leaves": 24,
-      "minecraft:redstone": 20,
-      "untitled_jam_mod:sweet_berry_jam": 23,
-      "minecraft:acacia_log": 10,
-      "minecraft:stone": 56,
-      "minecraft:oak_stairs": 41,
-      "minecraft:cooked_beef": 3,
-      "minecraft:slime_block": 4,
-      "minecraft:water_bucket": 8,
-      "minecraft:sticky_piston": 7,
-      "untitled_jam_mod:jam_jar": 15,
-      "minecraft:item_frame": 6,
-      "minecraft:redstone_torch": 2,
-      "minecraft:bucket": 3,
-      "minecraft:carved_pumpkin": 3,
-      "minecraft:dirt": 3,
-      "minecraft:oak_door": 16
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 1,
+      "minecraft:grass_block": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 64874,
+      "minecraft:walk_one_cm": 47330,
+      "minecraft:leave_game": 14,
+      "minecraft:walk_under_water_one_cm": 2499,
+      "minecraft:mob_kills": 4,
+      "minecraft:damage_taken": 605,
+      "minecraft:play_time": 68370,
+      "minecraft:damage_dealt": 3079,
+      "minecraft:jump": 344,
+      "minecraft:time_since_death": 32412,
+      "minecraft:drop": 5,
+      "minecraft:sprint_one_cm": 12753,
+      "minecraft:fall_one_cm": 4112,
+      "minecraft:total_world_time": 72487,
+      "minecraft:swim_one_cm": 331,
+      "minecraft:fly_one_cm": 50825,
+      "minecraft:walk_on_water_one_cm": 3617,
+      "minecraft:crouch_one_cm": 4923,
+      "minecraft:sneak_time": 3203,
+      "minecraft:deaths": 2
+    },
+    "minecraft:killed": {
+      "minecraft:iron_golem": 3,
+      "minecraft:sheep": 1
     },
     "minecraft:killed_by": {
       "minecraft:iron_golem": 1
@@ -67,32 +93,6 @@
       "minecraft:redstone": 1,
       "untitled_jam_mod:sweet_berry_jam": 1,
       "minecraft:stick": 1
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 7720,
-      "minecraft:walk_one_cm": 46727,
-      "minecraft:leave_game": 13,
-      "minecraft:walk_under_water_one_cm": 2499,
-      "minecraft:mob_kills": 4,
-      "minecraft:damage_taken": 605,
-      "minecraft:play_time": 39793,
-      "minecraft:damage_dealt": 3079,
-      "minecraft:jump": 342,
-      "minecraft:time_since_death": 3835,
-      "minecraft:drop": 5,
-      "minecraft:sprint_one_cm": 11845,
-      "minecraft:fall_one_cm": 4112,
-      "minecraft:total_world_time": 43900,
-      "minecraft:swim_one_cm": 331,
-      "minecraft:fly_one_cm": 46100,
-      "minecraft:walk_on_water_one_cm": 3617,
-      "minecraft:crouch_one_cm": 4923,
-      "minecraft:sneak_time": 3202,
-      "minecraft:deaths": 2
-    },
-    "minecraft:killed": {
-      "minecraft:iron_golem": 3,
-      "minecraft:sheep": 1
     }
   },
   "DataVersion": 4790

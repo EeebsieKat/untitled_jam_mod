@@ -3,6 +3,6 @@
   "textures": {
     "0": "untitled_jam_mod:block/stick",
     "1": "untitled_jam_mod:block/sweetberryjamsicle",
-    "particle": "minecraft:item/barrier"
+    "particle": "untitled_jam_mod:item/sweet_berry_jamsicle"
   }
 }

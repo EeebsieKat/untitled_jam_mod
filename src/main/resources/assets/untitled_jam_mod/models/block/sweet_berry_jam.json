@@ -1,9 +1,0 @@
-{
-  "parent": "untitled_jam_mod:custom/sweetberryjam",
-  "textures": {
-    "all": "untitled_jam_mod:block/jamjar",
-    "particle": "untitled_jam_mod:block/jamjar",
-    "0": "untitled_jam_mod:block/jamjar",
-    "2": "untitled_jam_mod:block/sweetberryjam-noisy"
-  }
-}

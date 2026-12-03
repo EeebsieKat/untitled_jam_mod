@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "untitled_jam_mod:item/sweet_berry_jamsicle"
+  }
+}

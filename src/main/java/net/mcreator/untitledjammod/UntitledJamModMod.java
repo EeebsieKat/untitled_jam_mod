@@ -22,7 +22,6 @@ import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.untitledjammod.init.UntitledJamModModTabs;
 import net.mcreator.untitledjammod.init.UntitledJamModModItems;
-import net.mcreator.untitledjammod.init.UntitledJamModModBlocks;
 
 import javax.annotation.Nullable;
 
@@ -50,7 +49,6 @@ public class UntitledJamModMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
-		UntitledJamModModBlocks.REGISTRY.register(modEventBus);
 		UntitledJamModModItems.REGISTRY.register(modEventBus);
 		UntitledJamModModTabs.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
